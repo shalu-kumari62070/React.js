@@ -1,0 +1,58 @@
+React Virtual DOM
+Definition
+Virtual DOM ek lightweight copy hai real DOM ki, jo memory me store hoti hai.
+React Virtual DOM ka use karta hai UI ko fast update karne ke liye.
+
+⚙️ How Virtual DOM Works :-
+1️⃣ Initial render → Virtual DOM create hota hai
+2️⃣ State change → new Virtual DOM banta hai
+3️⃣ Old vs New compare hota hai (Diffing)
+4️⃣ Sirf changed part update hota hai (Reconciliation)
+# 👉 Reconciliation = Virtual DOM compare + Real DOM update
+# Reconciliation wo process hai jisme React decide karta hai:-
+"UI me kya change hua hai aur Real DOM me kya update karna hai"
+
+# NOTE :- “createRoot initializes the React application, while Virtual DOM is created internally during rendering.(React jab render karta hai tab Virtual DOM banta hai)”
+
+# createRoot()
+1. Root container banata hai
+2. React app ko start karta hai
+3. DOM me attach karta hai
+
+# createRoot() → starting point
+# <App /> render → Virtual DOM banega
+# React → compare karega → update karega
+
+
+# React Fiber :-
+React Fiber is a reimplementation of React’s core algorithm that enables efficient and prioritized rendering.
+# 🔄 React Fiber kya karta hai?
+👉 Ye kaam ko chhote parts me tod deta hai (small tasks)
+👉 Aur priority decide karta hai :-
+    🔥 Important work pehle (user input)
+    🐢 Less important baad me
+
+# 👉 Fiber = “manages how updates happen”
+# 👉 Virtual DOM = “finds what changed”
+
+
+# 🧩 React Fiber vs Virtual DOM (Relation)
+# 🔹 Virtual DOM kya karta hai?
+👉 Ye ek copy banata hai UI ki
+👉 Ye check karta hai:
+“Kya change hua?”
+# 🔹 React Fiber kya karta hai?
+👉 Ye decide karta hai:
+“Kaise aur kab update karna hai?”
+
+Example :-  setCount(count + 1)
+# Step 1:
+👉 Virtual DOM:
+Old vs New compare karega
+Change detect karega
+# Step 2:
+👉 Fiber:
+Decide karega kaunsa kaam pehle kare
+Smooth update karega
+# Step 3:
+👉 Real DOM update hoga

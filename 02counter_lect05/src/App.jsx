@@ -6,7 +6,7 @@ import './App.css'
 function App() {
   let [counter, setCounter] = useState(0);
 
-  let [bg, setBg] = useState("pink");
+  let [bg, setBg] = useState("rgb");
 
   const changeBgColor = () => {
     let r = Math.floor(Math.random()*256);
@@ -19,6 +19,7 @@ function App() {
     if(counter <20){
       setCounter(counter + 1)
       console.log("value = ", counter);
+      console.log("Random value = ", Math.random())
     } 
   }
 
@@ -33,6 +34,7 @@ function App() {
      <h1>Click to Change: Increase & Decrease values</h1>
      <h2>Counter value : {counter }</h2>
      <button onClick={addValue}>Add Value</button> 
+     {/* <button onClick={addValue()}></button> // Function turant run ho jayega (click ke bina ) */}
      <br />
      <br />
      <button onClick={removeValue}>Remove Value</button>

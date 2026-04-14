@@ -1,0 +1,8 @@
+#onClick={functionName}
+= "Click hone par function chalana"
+Example :- 
+<button onClick={addValue}></button> ye sahi hai 
+
+
+#Function turant run ho jayega (click ke bina )
+<button onClick={addValue()}></button> to ye galt hai 
