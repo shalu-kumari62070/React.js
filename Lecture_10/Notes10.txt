@@ -1,0 +1,38 @@
+# Problem kya hoti hai?
+React me jab component re-render hota hai :- har baar naya function create hota hai
+const handleClick = () => {
+  console.log("clicked");
+};
+
+➡️ Ye function har render me naya banega.
+➡️ Isse performance issue ho sakta hai.
+
+# Solution: useCallback
+Ye function ko cache(Cache = kisi cheez ko save karke rakhna taaki baar-baar dobara na banana pade) kar deta hai. useCallback ek React hook hai jo function ko memorize (yaad) karke rakhta hai, taaki wo har render pe dubara create na ho.
+Example :-
+import { useCallback } from "react";
+const handleClick = useCallback(() => {
+  console.log("clicked");
+}, []);
+➡️ Ab ye function same rahega jab tak dependency change na ho.
+
+Syntax :-
+const memoizedFunction = useCallback(() => {
+  // logic
+}, [dependencies]);
+
+
+useCallback dependencies → function kab recreate hoga
+useEffect dependencies → effect kab run hoga
+
+useRef ;-
+With null (recommended) :- 
+const passwordRef = useRef(null);
+👉 Initial value:
+passwordRef.current = null
+✔ Clear hai ki abhi kuch assign nahi hua
+
+Without null
+const passwordRef = useRef();
+👉 Initial value:
+passwordRef.current = undefined

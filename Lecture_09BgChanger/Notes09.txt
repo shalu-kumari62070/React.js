@@ -1,0 +1,27 @@
+style vs className :-
+Inline style is useful for dynamic values, while className is preferred for reusable and static styling.className is used for static and reusable styling, while style is used for dynamic values that change at runtime.
+UI design → className, UI change → style
+
+Dynamic value → style use karo
+Example :-
+<button className="bg-red-500 text-white px-4 py-2 rounded">
+  Click Me
+</button>
+Yaha:-
+color fixed hai (bg-red-500) and design same rahega
+
+Static design → className use karo
+Example :- 
+<div style={{ background: color }}>
+  Background
+</div>
+Yaha:
+color change ho raha hai (state se) and UI automatically update
+
+Real Example:-
+<button
+  className="px-3 py-1 rounded text-white"
+  style={{ backgroundColor: color }}
+>
+Click
+</button>

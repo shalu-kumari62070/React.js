@@ -8,7 +8,7 @@ React Virtual DOM ka use karta hai UI ko fast update karne ke liye.
 2️⃣ State change → new Virtual DOM banta hai
 3️⃣ Old vs New compare hota hai (Diffing)
 4️⃣ Sirf changed part update hota hai (Reconciliation)
-# 👉 Reconciliation = Virtual DOM compare + Real DOM update
+# Reconciliation = Virtual DOM compare + Real DOM update
 # Reconciliation wo process hai jisme React decide karta hai:-
 "UI me kya change hua hai aur Real DOM me kya update karna hai"
 
@@ -35,8 +35,7 @@ React Fiber is a reimplementation of React’s core algorithm that enables effic
 # 👉 Fiber = “manages how updates happen”
 # 👉 Virtual DOM = “finds what changed”
 
-
-# 🧩 React Fiber vs Virtual DOM (Relation)
+# 🧩 React Fiber vs Virtual DOM (Relation) :-
 # 🔹 Virtual DOM kya karta hai?
 👉 Ye ek copy banata hai UI ki
 👉 Ye check karta hai:

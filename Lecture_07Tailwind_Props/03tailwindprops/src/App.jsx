@@ -11,13 +11,15 @@ function App() {
     age:20
   }
   let newArr = [1, 2, 3, 4, 5];
-
   return (
     <>
       <h1 className='bg-green-400 text-black rounded-xl mb-4'> tailwind test </h1>
-
-      <Card username = "chaiaurcode" someObj ={myobj} sone = {newArr} />
-
+      <Card username = "chaiaurcode" someObj ={myobj} somearr = {newArr} 
+      myobjs = {{
+              username:"sita",
+              age:21
+              }}
+      />
     </>
   )
 }

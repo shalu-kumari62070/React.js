@@ -1,0 +1,37 @@
+setCounter(counter + 1);
+setCounter(counter + 1);
+setCounter(counter + 1);
+huum soch rahe ho ki counter +3 ho jayega But actual me sirf +1 hota hai
+# Aisa kyun?
+React state updates ko batch (group) karta hai.
+Example :-
+counter = 0
+setCounter(0 + 1)
+setCounter(0 + 1)
+setCounter(0 + 1)
+Final result = 1 (not 5)
+Note :- yaha har baar same old value use hoti hai
+
+# soluiton :-
+Correct Way:- use karo Functional Update
+const addValue = () => {
+  setCounter(prev => prev + 1);
+  setCounter(prev => prev + 1);
+  setCounter(prev => prev + 1);
+}
+
+Ab kya hoga? 
+Note :- Har baar latest value milti hai
+prev = 0 → 1
+prev = 1 → 2
+prev = 2 → 3
+Final result = +3 (ab one click me direct +3 increase hoga)
+
+
+setCounter() kya accept karta hai?
+setCounter() 2 types ki value accept karta hai:
+1. Direct Value (Normal value) :- Jab tum directly new value dena chahte ho
+Example :- setCounter(5);
+
+2. Function (Functional Update) :- Jab new value previous value pe depend karti hai
+Example :- setCounter(prev => prev + 1);
